@@ -1,0 +1,25 @@
+{
+  "tables": {
+    "2026": {
+      "source": "BOE-A-2023-13741 y tablas 2026 (BOE-A-2026-5300)",
+      "hours": 1764,
+      "weekly": 39,
+      "levels": {
+        "1": ["Dirección",41801.45,109.1,231.16,37.62],
+        "2": ["Jefatura de departamento o área",37882.25,98.87,209.49,34.09],
+        "3": ["Jefatura de proyecto, análisis funcional",32662.92,85.25,180.63,29.4],
+        "4": ["Titulado superior, analista",27443.59,71.64,151.77,24.7],
+        "5": ["Titulado medio, programador sénior, responsable de servicios",24179.17,63.11,133.71,21.76],
+        "6": ["Supervisor/a A, técnico administrativo",20624.78,53.79,114.06,18.52],
+        "7": ["Supervisor/a B",19689.43,51.37,108.88,17.7],
+        "8": ["Coordinación, formación, calidad, oficial administrativo",18707.27,48.77,103.44,16.81],
+        "9": ["Gestor/a telefónico/a",18052.54,47.06,99.81,16.22],
+        "10": ["Teleoperador/a u operador/a",17139.58,44.51,94.39,15.33]
+      },
+      "language": 130.95,
+      "night": 1.96,
+      "transport": 6.56,
+      "remote": [1.34,1.05]
+    }
+  }
+}
