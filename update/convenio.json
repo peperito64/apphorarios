@@ -1,4 +1,9 @@
 {
+  "notice": {
+    "id": "2026-12-vigencia",
+    "title": "Tu convenio termina el 31 de diciembre",
+    "text": "El III Convenio de contact center tiene vigencia hasta el 31 de diciembre de 2026 (art. 6). Si nadie lo denuncia, se prorroga un año. Mientras no se firme otro o salgan tablas nuevas, la app sigue calculando con las reglas y los importes de 2026.\n\nCuando cambie algo te lo diré aquí y con una notificación."
+  },
   "tables": {
     "2026": {
       "source": "BOE-A-2023-13741 y tablas 2026 (BOE-A-2026-5300)",
